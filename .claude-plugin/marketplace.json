@@ -11,8 +11,8 @@
     {
       "name": "tachyon",
       "source": "./",
-      "description": "Use Tachyon browser, CLI, Storage, Linear, Sentry, Slack notification, and incident reporting workflows from Claude Code.",
-      "version": "0.5.1",
+      "description": "Use Tachyon CLI, Storage, Linear, Sentry, Slack notification, and incident reporting workflows from Claude Code.",
+      "version": "0.6.0",
       "author": {
         "name": "Quantum Box"
       },
@@ -20,8 +20,6 @@
       "category": "developer-tools",
       "tags": [
         "tachyon",
-        "browser",
-        "cdp",
         "cloud-apps",
         "linear",
         "sentry",
