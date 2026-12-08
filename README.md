@@ -1,12 +1,25 @@
 # Tachyon Skills
 
-Codex and Claude Code plugin for Tachyon workflows: remote browser control (k3s Cloudflare Mesh CDP gateway), Tachyon CLI Cloud App/build/log inspection, Storage integration, Linear issue management, Sentry issue operations, Slack notification checks, incident reporting, and formal verification of critical logic.
+> [!IMPORTANT]
+> **This repository is deprecated.** The skills now ship with the Tachyon CLI
+> ([`quantum-box/tachyon-sdk`](https://github.com/quantum-box/tachyon-sdk), CLI 0.6.105 and later),
+> so their version always matches your CLI:
+>
+> ```bash
+> tachyon self-update
+> tachyon skills install --claude   # or --codex / --agents
+> ```
+>
+> Uninstall this plugin (`/plugin uninstall tachyon@tachyon-skills`) after switching.
+> `tachyon-browser` was retired and not carried over. `formal-verification` lives in
+> `quantum-box/tachyon-apps` under `.claude/skills/`.
+
+Codex and Claude Code plugin for Tachyon workflows: Tachyon CLI Cloud App/build/log inspection, Storage integration, Linear issue management, Sentry issue operations, Slack notification checks, incident reporting, and formal verification of critical logic.
 
 Split out from the private [`quantum-box/agent-packages`](https://github.com/quantum-box/agent-packages) repository's `plugins/tachyon` so it can be distributed publicly without requiring organization credentials.
 
 ## Skills
 
-- `tachyon-browser`: use the Tachyon k3s Cloudflare Mesh remote Chromium CDP gateway with agent-browser, Playwright, Codex, or Claude Code.
 - `tachyon-cli`: set up auth profiles and inspect Tachyon Cloud Apps, builds, build and runtime logs, and live build status. For `tachyon.yml`, env vars, and deploys, install the CLI's bundled skill with `tachyon skills install tachyon-cloud`.
 - `tachyon-storage`: integrate file uploads, reads, and deletion through Tachyon Storage; migrate direct R2 access and diagnose storage failures.
 - `tachyon-linear`: manage Linear issues through Tachyon's project-management integration.
@@ -39,7 +52,7 @@ For local development:
 claude --plugin-dir .
 ```
 
-This exposes `/tachyon:tachyon-browser`, `/tachyon:tachyon-cli`, `/tachyon:tachyon-storage`, `/tachyon:tachyon-linear`, `/tachyon:tachyon-sentry`, `/tachyon:tachyon-slack-notify`, `/tachyon:incident-report`, and `/tachyon:formal-verification`. It also adds `remote-browser` to the Bash PATH while enabled.
+This exposes `/tachyon:tachyon-cli`, `/tachyon:tachyon-storage`, `/tachyon:tachyon-linear`, `/tachyon:tachyon-sentry`, `/tachyon:tachyon-slack-notify`, `/tachyon:incident-report`, and `/tachyon:formal-verification`.
 
 ### Codex app
 

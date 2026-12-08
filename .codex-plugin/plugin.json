@@ -1,6 +1,6 @@
 {
   "name": "tachyon",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "Tachyon operational workflows, incident reporting, and formal verification.",
   "author": {
     "name": "Quantum Box"
@@ -9,10 +9,10 @@
   "interface": {
     "displayName": "Tachyon",
     "shortDescription": "Use Tachyon tools and operational workflows.",
-    "longDescription": "Use Tachyon workflows for the private k3s Cloudflare Mesh CDP browser gateway, Tachyon CLI Cloud App/build/log inspection, Storage integration, Linear issue management, Sentry issue operations, Slack notifications, incident reports with plain-language summaries and technical evidence, and formal verification of critical logic with Verus or TLA+.",
+    "longDescription": "Use Tachyon workflows for Tachyon CLI Cloud App/build/log inspection, Storage integration, Linear issue management, Sentry issue operations, Slack notifications, incident reports with plain-language summaries and technical evidence, and formal verification of critical logic with Verus or TLA+.",
     "developerName": "Quantum Box",
     "category": "Developer Tools",
     "capabilities": [],
-    "defaultPrompt": "Use the Tachyon skills for browser, CLI, Storage, Linear, Sentry, Slack, or incident reporting workflows."
+    "defaultPrompt": "Use the Tachyon skills for CLI, Storage, Linear, Sentry, Slack, or incident reporting workflows."
   }
 }
